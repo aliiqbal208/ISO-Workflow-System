@@ -87,6 +87,8 @@ def create_app():
     if components_col.count_documents({}) == 0:
         logger.info("📦 Database is empty — running seed...")
         from seed import seed
+import utils.transport
+import utils.session
         seed()
 
     @app.route("/")
