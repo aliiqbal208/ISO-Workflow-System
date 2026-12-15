@@ -9,8 +9,8 @@ It is intended to give new developers and AI agents immediate, accurate context.
 ## Snapshot
 - Repository: `aliiqbal208/ISO-Workflow-System`
 - Default branch: `main`
-- Commit: `f2f225d701807fff37119a1a544badf6638a1b6e`
-- Commit date: `2026-05-17T01:05:05+05:00`
+- Commit: `dddb9ebf161fbf429300273219264079e833fa6f`
+- Commit date: `2026-05-16T13:05:17-07:00`
 
 ## Start Here
 1. Read `AGENTS.md`.
